@@ -40,7 +40,9 @@ pub mod caps {
 impl Administration {
     #[on_load]
     fn init() {
-        log_debug!("[Administration] Initializing canonical administration coordinator (v0.19.0)...");
+        log_debug!(
+            "[Administration] Initializing canonical administration coordinator (v0.19.0)..."
+        );
 
         // 1. Register capabilities
         Auth::register_capability(
